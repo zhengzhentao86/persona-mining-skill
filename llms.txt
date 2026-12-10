@@ -1,0 +1,13 @@
+# 人群挖掘 S2 · Identify and prioritize buyer personas from verified buying reasons
+
+> 人群挖掘、用户画像、目标人群分析、抖音人群定位。从买点倒推目标人群，按需求强度和内容证据排序，标出优先测试对象。从 S1 买点库倒推谁更需要这个产品，不直接写成片脚本。
+
+S1 买点库或明确的购买理由。抖音内容验证需要可访问的公开样本。
+
+- [Skill](https://github.com/zhengzhentao86/persona-mining-skill/blob/main/persona-mining/SKILL.md)
+- [Install](https://github.com/zhengzhentao86/persona-mining-skill/blob/main/docs/INSTALLATION.md)
+- [Example](https://github.com/zhengzhentao86/persona-mining-skill/blob/main/docs/EXAMPLES.md)
+- [FAQ](https://github.com/zhengzhentao86/persona-mining-skill/blob/main/docs/FAQ.md)
+- [中文导航](https://zhengzhentao86.github.io/ai-ecommerce-skills/persona-mining.html)
+
+本仓库公开可见，未提供独立的开源许可证。商用、改编或再分发前请向作者确认授权。

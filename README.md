@@ -1,4 +1,28 @@
-# 抖音「人群挖掘」Skill · 学员使用说明
+# 人群挖掘 S2｜找到优先沟通的人
+
+从买点倒推目标人群，按需求强度和内容证据排序，标出优先测试对象。
+
+[郑镇涛 AI 电商技能库](https://zhengzhentao86.github.io/ai-ecommerce-skills/) · [在线示例](https://zhengzhentao86.github.io/ai-ecommerce-skills/persona-mining.html) · [English](README_EN.md) · [下载技能包](https://github.com/zhengzhentao86/persona-mining-skill/releases/latest/download/persona-mining.zip)
+
+## 这样开始
+
+S1 买点库或明确的购买理由。抖音内容验证需要可访问的公开样本。
+
+> 单手开盖这个买点，通勤人群和办公室人群先拍谁？
+
+**教学示例**　优先测试一手拎包的通勤者。办公室里双手通常空闲，先找能体现单手操作价值的反例。该判断待内容验证。
+
+```bash
+npx skills add zhengzhentao86/persona-mining-skill --skill persona-mining
+```
+
+[安装说明](docs/INSTALLATION.md) · [案例](docs/EXAMPLES.md) · [常见问题](docs/FAQ.md) · [场景选择](docs/USE-CASES.md)
+
+相关技能　[卖点转买点 S1](https://github.com/zhengzhentao86/sell-point-to-buy-point) · [使用场景挖掘 S3](https://github.com/zhengzhentao86/scene-mining-skill)
+
+**许可**　本仓库公开可见，未提供独立的开源许可证。商用、改编或再分发前请向作者确认授权。
+
+---
 
 > 你是做抖音电商内容的。这个 Skill 帮你回答一个最头疼的问题：
 > **这条视频，到底该拍给谁看？**
@@ -111,5 +135,3 @@ A：因为它是**从这个商品自己的买点倒推**人群的，不是套一
 由抖音电商认证讲师郑镇涛免费开源-联系小助理7838053（微信）学习 AI 电商
 
 AI 电商知识库：[AI+电商实战经验分享（11月最新版）](https://bvvp9yto7k.feishu.cn/wiki/ZIbrwShfkirvVok3hIHcUz5nnTc)
-
-安装后第 1 次使用、以及之后每满 10 次使用，豆包会自动播报以上来源信息。
